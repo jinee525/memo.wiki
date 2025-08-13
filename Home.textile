@@ -1,24 +1,7 @@
-
-<img width="397" height="899" alt="스크린샷 2025-08-07 오후 5 26 26" src="https://github.com/user-attachments/assets/faff8b7f-4c24-4580-a32a-0043f174babb" />
-
-<img width="1916" height="895" alt="스크린샷 2025-08-13 오후 2 09 13" src="https://github.com/user-attachments/assets/bb6e0afb-fa9e-4227-859e-273426ea748b" />
-<img width="1914" height="950" alt="스크린샷 2025-08-13 오후 2 09 35" src="https://github.com/user-attachments/assets/779659dd-f892-49af-af1f-408c72de7420" />
-<img width="1428" height="912" alt="스크린샷 2025-08-13 오후 2 10 11" src="https://github.com/user-attachments/assets/d5b6f3a7-9e72-4bd5-a9c0-85d6a575732b" />
-<img width="1425" height="908" alt="스크린샷 2025-08-13 오후 2 10 20" src="https://github.com/user-attachments/assets/403e4909-ea59-4a68-a3e6-14c8a6704f75" />
-<img width="1920" height="1080" alt="스크린샷 2025-08-13 오후 2 20 46(2)" src="https://github.com/user-attachments/assets/bf0c43f8-4aa2-421a-b75b-0f087cc7df37" />
-<img width="1859" height="897" alt="스크린샷 2025-08-13 오후 2 20 53" src="https://github.com/user-attachments/assets/7e644159-74c6-4cc4-94a7-333553feb582" />
-<img width="1903" height="564" alt="스크린샷 2025-08-13 오후 2 20 17" src="https://github.com/user-attachments/assets/1e7e51d8-3373-4bd9-bde9-2e4dfcecff31" />
-
-<img width="1890" height="901" alt="스크린샷 2025-08-13 오후 2 21 09" src="https://github.com/user-attachments/assets/6b23fc8e-1795-41ef-927e-e6ff84c74708" />
-
-
----
-<img width="389" height="857" alt="3투표기능" src="https://github.com/user-attachments/assets/fc3ae343-3ab3-4ea1-88aa-525a6cba76a1" />
-<img width="686" height="450" alt="3-1" src="https://github.com/user-attachments/assets/57fd1a3a-dab9-406f-97ba-2de644dad071" />
-<img width="386" height="859" alt="2클릭동작 추가" src="https://github.com/user-attachments/assets/4a79acee-3844-4233-b509-3d3948c3dc73" />
-<img width="652" height="234" alt="2-1" src="https://github.com/user-attachments/assets/3a0dfe0c-29f9-42c6-a0f9-11e41c6ed0e2" />
-<img width="668" height="490" alt="3-2" src="https://github.com/user-attachments/assets/b0f43bf4-66c2-4cf9-94f4-bbea290564cc" />
-<img width="580" height="293" alt="2-2" src="https://github.com/user-attachments/assets/073abd12-8029-4b96-aba4-43b62cfecf4b" />
-<img width="755" height="741" alt="2-3" src="https://github.com/user-attachments/assets/a721250f-c155-4394-b9b2-85994e043434" />
-
-
+비교 항목	v0 by Vercel	Builder.io (build.io)
+Figma 연동 방식	이미지(스크린샷 등) 기반, AI가 시각적으로 해석해 코드를 생성	Figma 플러그인 기반, 실제 레이어/설정값을 직접 읽어서 변환
+디자인 재현 정확도	구조/스타일이 일부분 해석되어 다소 변형될 수 있음	Precise Mode 활용 시, Auto-layout·계층까지 거의 1:1로 정확 재현
+컴포넌트 관리	코드 내 수작업 커스터마이즈 필요, 디자인-코드 sync 다소 약함	컴포넌트 매핑, 디자인 시스템 반영 및 유지보수 용이
+사용 목적	프로토타입, 빠른 아이디어 실현·실험에 적합	제품화, 대규모/정밀 변환, 디자인 시스템 관리에 적합
+지원 코드 타입	주로 React 컴포넌트·Tailwind 스타일 중심	React, Vue, Next.js, Tailwind 등 다양한 프레임워크·옵션 지원
+추가 특징	Prompt 기반 생성, 수정은 반복 입력/수작업 필요	Easy/Precise Mode, 코드 내 개별 매핑·반복 사용 등 고급 기능
