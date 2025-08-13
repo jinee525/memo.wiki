@@ -10,3 +10,15 @@
 <img width="1903" height="564" alt="스크린샷 2025-08-13 오후 2 20 17" src="https://github.com/user-attachments/assets/1e7e51d8-3373-4bd9-bde9-2e4dfcecff31" />
 
 <img width="1890" height="901" alt="스크린샷 2025-08-13 오후 2 21 09" src="https://github.com/user-attachments/assets/6b23fc8e-1795-41ef-927e-e6ff84c74708" />
+
+
+---
+<img width="389" height="857" alt="3투표기능" src="https://github.com/user-attachments/assets/fc3ae343-3ab3-4ea1-88aa-525a6cba76a1" />
+<img width="686" height="450" alt="3-1" src="https://github.com/user-attachments/assets/57fd1a3a-dab9-406f-97ba-2de644dad071" />
+<img width="386" height="859" alt="2클릭동작 추가" src="https://github.com/user-attachments/assets/4a79acee-3844-4233-b509-3d3948c3dc73" />
+<img width="652" height="234" alt="2-1" src="https://github.com/user-attachments/assets/3a0dfe0c-29f9-42c6-a0f9-11e41c6ed0e2" />
+<img width="668" height="490" alt="3-2" src="https://github.com/user-attachments/assets/b0f43bf4-66c2-4cf9-94f4-bbea290564cc" />
+<img width="580" height="293" alt="2-2" src="https://github.com/user-attachments/assets/073abd12-8029-4b96-aba4-43b62cfecf4b" />
+<img width="755" height="741" alt="2-3" src="https://github.com/user-attachments/assets/a721250f-c155-4394-b9b2-85994e043434" />
+
+
